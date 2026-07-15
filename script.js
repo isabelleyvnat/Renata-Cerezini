@@ -11,7 +11,9 @@ const observer = new IntersectionObserver(
 );
 
 document
-  .querySelectorAll(".section-heading, .situation-card, .step-card, .analysis__card, .office__content, .office__brand-panel, .faq-item, .final-cta__box, .trust-item")
+  .querySelectorAll(
+    ".hero__copy, .hero__media, .benefit-card, .section-heading, .info-card, .analysis__copy, .analysis__panel, .step-card, .office, .faq-item"
+  )
   .forEach((element) => {
     element.classList.add("reveal");
     observer.observe(element);

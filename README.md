@@ -7,7 +7,7 @@ Landing page estatica para divulgacao de atendimento juridico sobre salario-mate
 - `index.html`: pagina principal
 - `styles.css`: estilos
 - `script.js`: animacoes leves
-- `assets/`: logos e imagens
+- `RF-LETREIRO.png`, `RF.png`, `identidade-visual.jpeg`, `renata-freire.jpeg`: assets da marca
 
 ## Publicacao na Vercel
 
@@ -19,10 +19,5 @@ Landing page estatica para divulgacao de atendimento juridico sobre salario-mate
 ## Observacoes
 
 - Todos os botoes direcionam para o WhatsApp configurado no HTML.
-- O favicon usa `assets/RF.png`.
-- O preview de compartilhamento usa `assets/identidade-visual.jpeg`.
-
-## Ajustes recomendados apos publicar
-
-- Atualizar a URL canonica e `og:url` quando o dominio final estiver definido.
-- Se desejar um preview social mais forte, substituir a imagem Open Graph por uma arte em formato horizontal.
+- O favicon usa `RF.png`.
+- O preview de compartilhamento usa `identidade-visual.jpeg`.
