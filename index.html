@@ -38,7 +38,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;family=Montserrat:wght@400;500;600;700&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Montserrat:wght@300;400;500;600&amp;display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./styles.css" />
@@ -65,29 +65,34 @@
       </svg>
     </a>
 
+    <div class="topbar">
+      <div class="container topbar__inner">
+        <img
+          class="topbar__brand"
+          src="./RF-LETREIRO.png"
+          alt="Renata Cerezini Advocacia Previdenciária"
+        />
+      </div>
+    </div>
+
     <header class="hero">
-      <div class="hero__backdrop"></div>
-      <div class="container hero__frame">
-        <div class="hero__copy">
-          <img
-            class="hero__brand"
-            src="./RF-LETREIRO.png"
-            alt="Renata Cerezini Advocacia Previdenciária"
-          />
-          <p class="hero__eyebrow">Atendimento online e humanizado em todo o Brasil</p>
-          <h1>
-            <span class="hero__intro">Está grávida, teve um filho recentemente?</span>
-            <span class="hero__headline">
-              Descubra se você pode ter direito ao salário-maternidade.
-            </span>
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <h1 class="hero__title">
+            <span class="hero__title-intro"
+              >Está grávida ou teve um filho recentemente?</span
+            >
+            <span class="hero__title-main"
+              >Descubra se você pode ter direito ao salário-maternidade.</span
+            >
           </h1>
-          <p class="hero__text">
+          <p class="hero__lead">
             Muitas mulheres acreditam que apenas quem tem carteira assinada pode
-            receber o salário-maternidade. No entanto, em alguns casos,
-            mulheres desempregadas, MEIs, autônomas, trabalhadoras rurais e
-            seguradas do INSS também podem ter direito ao benefício.
+            receber o salário-maternidade. Em alguns casos, mulheres
+            desempregadas, MEIs, autônomas, trabalhadoras rurais e seguradas do
+            INSS também podem ter direito ao benefício.
           </p>
-          <p class="hero__text hero__text--soft">
+          <p class="hero__support">
             Uma análise da sua situação pode ajudar a verificar se os requisitos
             estão presentes no seu caso.
           </p>
@@ -111,40 +116,18 @@
           </div>
         </div>
 
-        <div class="hero__media">
-          <div class="portrait-card">
-            <img
-              class="portrait-card__image"
-              src="./renata-freire.jpeg"
-              alt="Dra. Renata Cerezini"
-            />
-            <div class="portrait-card__caption">
-              <span>Advocacia e Consultoria Previdenciária</span>
-              <strong>Estratégia. Planejamento. Resultados.</strong>
-            </div>
+        <div class="hero__image-wrap">
+          <img
+            class="hero__image"
+            src="./renata-freire.jpeg"
+            alt="Dra. Renata Cerezini"
+          />
+          <div class="hero__image-caption">
+            <p class="hero__image-name">Dra Renata Freire Cerezini</p>
+            <p class="hero__image-kicker">
+              Atendimento online e humanizado em todo o Brasil
+            </p>
           </div>
-        </div>
-      </div>
-
-      <div class="container">
-        <div class="hero__benefits">
-          <article class="benefit-card">
-            <strong>Análise individual da sua situação</strong>
-          </article>
-          <article class="benefit-card">
-            <strong>Orientação jurídica previdenciária</strong>
-          </article>
-          <article class="benefit-card">
-            <strong>Atendimento online com acompanhamento próximo</strong>
-          </article>
-          <article class="benefit-card">
-            <strong>Atendimento online</strong>
-            <span>Com acolhimento e análise individual</span>
-          </article>
-          <article class="benefit-card">
-            <strong>Foco previdenciário</strong>
-            <span>Orientação jurídica clara e estratégica</span>
-          </article>
         </div>
       </div>
     </header>
@@ -153,12 +136,12 @@
       <section class="section">
         <div class="container">
           <div class="section-heading">
-            <p class="section-heading__eyebrow">Entenda seu cenário</p>
+            <p class="kicker">Entenda seu cenário</p>
             <h2>Qual situação mais se aproxima do seu caso?</h2>
           </div>
 
-          <div class="situation-grid">
-            <article class="info-card">
+          <div class="scenario-list">
+            <article class="scenario-item">
               <p>Estou grávida e quero saber se tenho direito ao benefício</p>
               <a
                 class="text-link"
@@ -168,7 +151,7 @@
                 >Quero orientação</a
               >
             </article>
-            <article class="info-card">
+            <article class="scenario-item">
               <p>Tive um filho recentemente</p>
               <a
                 class="text-link"
@@ -178,7 +161,7 @@
                 >Quero orientação</a
               >
             </article>
-            <article class="info-card">
+            <article class="scenario-item">
               <p>Sou MEI ou autônoma</p>
               <a
                 class="text-link"
@@ -188,7 +171,7 @@
                 >Quero orientação</a
               >
             </article>
-            <article class="info-card">
+            <article class="scenario-item">
               <p>Estou desempregada</p>
               <a
                 class="text-link"
@@ -198,7 +181,7 @@
                 >Quero orientação</a
               >
             </article>
-            <article class="info-card">
+            <article class="scenario-item">
               <p>Meu pedido foi negado pelo INSS</p>
               <a
                 class="text-link"
@@ -208,7 +191,7 @@
                 >Quero orientação</a
               >
             </article>
-            <article class="info-card">
+            <article class="scenario-item">
               <p>Quero entender quais documentos são necessários</p>
               <a
                 class="text-link"
@@ -222,11 +205,11 @@
         </div>
       </section>
 
-      <section class="section section--accent">
+      <section class="section section--tone">
         <div class="container analysis">
           <div class="analysis__copy">
-            <div class="section-heading section-heading--left">
-              <p class="section-heading__eyebrow">Análise jurídica responsável</p>
+            <div class="section-heading">
+              <p class="kicker">Análise jurídica responsável</p>
               <h2>O que pode ser analisado no seu caso?</h2>
             </div>
             <p>
@@ -242,59 +225,60 @@
               A avaliação permite compreender quais regras podem ser aplicáveis
               ao seu caso e quais medidas podem ser adotadas.
             </p>
-            <a
-              class="button button--primary"
-              href="https://wa.me/5567999002008?text=Ol%C3%A1%2C%20quero%20solicitar%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica%20sobre%20sal%C3%A1rio-maternidade."
-              target="_blank"
-              rel="noreferrer"
-            >
-              Solicitar orientação jurídica
-            </a>
-          </div>
-
-          <aside class="analysis__panel">
             <p class="analysis__label">Na análise, podem ser observados:</p>
-            <ul>
-              <li>Histórico de contribuições</li>
-              <li>Qualidade de segurada</li>
-              <li>Documentação disponível</li>
-              <li>Requisitos aplicáveis ao benefício</li>
-            </ul>
-          </aside>
+            <div class="analysis__list">
+              <div class="analysis__points">
+                <article>Histórico de contribuições</article>
+                <article>Qualidade de segurada</article>
+                <article>Documentação disponível</article>
+                <article>Requisitos aplicáveis ao benefício</article>
+              </div>
+            </div>
+            <div class="analysis__action">
+              <a
+                class="button button--primary"
+                href="https://wa.me/5567999002008?text=Ol%C3%A1%2C%20quero%20solicitar%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica%20sobre%20sal%C3%A1rio-maternidade."
+                target="_blank"
+                rel="noreferrer"
+              >
+                Solicitar orientação jurídica
+              </a>
+            </div>
+          </div>
         </div>
       </section>
 
       <section class="section">
         <div class="container">
           <div class="section-heading">
-            <p class="section-heading__eyebrow">Atendimento com clareza</p>
+            <p class="kicker">Atendimento com clareza</p>
             <h2>Como funciona o atendimento?</h2>
           </div>
 
-          <div class="steps">
-            <article class="step-card">
-              <span class="step-card__number">1</span>
+          <div class="process-grid">
+            <article class="process-item">
+              <span>01</span>
               <h3>Análise inicial</h3>
               <p>
                 Entendimento da sua situação e das principais dúvidas
                 relacionadas ao benefício.
               </p>
             </article>
-            <article class="step-card">
-              <span class="step-card__number">2</span>
+            <article class="process-item">
+              <span>02</span>
               <h3>Avaliação documental</h3>
               <p>Verificação dos documentos necessários para análise do caso.</p>
             </article>
-            <article class="step-card">
-              <span class="step-card__number">3</span>
+            <article class="process-item">
+              <span>03</span>
               <h3>Orientação jurídica</h3>
               <p>
                 Esclarecimento sobre os requisitos e possibilidades aplicáveis à
                 sua situação.
               </p>
             </article>
-            <article class="step-card">
-              <span class="step-card__number">4</span>
+            <article class="process-item">
+              <span>04</span>
               <h3>Acompanhamento</h3>
               <p>
                 Suporte durante as etapas necessárias para condução da demanda.
@@ -315,10 +299,10 @@
         </div>
       </section>
 
-      <section class="section office-section">
+      <section class="section">
         <div class="container office">
           <div class="section-heading section-heading--left">
-            <p class="section-heading__eyebrow">Sobre o escritório</p>
+            <p class="kicker">Sobre o escritório</p>
             <h2>Atuação técnica e acolhimento em cada etapa</h2>
           </div>
           <p>
@@ -348,7 +332,7 @@
       <section class="section faq-section">
         <div class="container">
           <div class="section-heading">
-            <p class="section-heading__eyebrow">Perguntas frequentes</p>
+            <p class="kicker">Perguntas frequentes</p>
             <h2>Esclarecimentos importantes</h2>
           </div>
 
@@ -394,13 +378,11 @@
 
     <footer class="footer">
       <div class="container footer__inner">
-        <div class="brand-plaque">
-          <img
-            class="footer__brand"
-            src="./RF-LETREIRO.png"
-            alt="Renata Cerezini Advocacia Previdenciária"
-          />
-        </div>
+        <img
+          class="footer__brand"
+          src="./RF-LETREIRO.png"
+          alt="Renata Cerezini Advocacia Previdenciária"
+        />
         <p>
           Conteúdo informativo. A análise jurídica depende da avaliação
           individual de cada caso.

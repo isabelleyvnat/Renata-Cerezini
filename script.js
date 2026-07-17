@@ -12,7 +12,7 @@ const observer = new IntersectionObserver(
 
 document
   .querySelectorAll(
-    ".hero__copy, .hero__media, .benefit-card, .section-heading, .info-card, .analysis__copy, .analysis__panel, .step-card, .office, .faq-item"
+    ".hero__content, .hero__image-wrap, .section-heading, .scenario-item, .analysis__copy, .analysis__list, .analysis__action, .process-item, .office, .faq-item"
   )
   .forEach((element) => {
     element.classList.add("reveal");
